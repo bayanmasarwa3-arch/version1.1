@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرض الصور - Loving Homes Dog Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="about.html">نبذة عنا</a>
+<a href="services.html">الخدمات</a>
+<a href="gallery.html" class="active">معرض الصور</a>
+<a href="sustainability.html">الاستدامة</a>
+<a href="contact.html">اتصل بنا</a>
+</nav>
+</header>
+
+<section class="services-title">
+<h1>معرض الصور</h1>
+</section>
+
+<main class="contact-main content">
+
+
+<p class="gallery-intro">
+في هذا المعرض يمكنكم مشاهدة بعض اللحظات الجميلة للكلاب أثناء إقامتهم
+في فندق Loving Homes حيث نوفر لهم بيئة آمنة وممتعة مليئة باللعب والرعاية.
+</p>
+
+<div class="gallery-grid">
+
+<div class="gallery-card">
+<img src="images/جلسة لعب خارجية.jpg" onclick="openImage(this)">
+<p>كلب يستمتع بوقت اللعب في المساحة الخارجية.</p>
+</div>
+
+<div class="gallery-card">
+<img src="images/غرف اقامة الكلاب.jpg" onclick="openImage(this)">
+<p>غرف مريحة ومجهزة لإقامة الكلاب.</p>
+</div>
+
+<div class="gallery-card">
+<img src="images/جلسة حلاقة احترافية.jpg" onclick="openImage(this)">
+<p>جلسة حلاقة احترافية للكلاب.</p>
+</div>
+
+<div class="gallery-card">
+<img src="images/وقت الاستمتاع.jpg" onclick="openImage(this)">
+<p>الكلاب تستمتع باللعب مع بعضها.</p>
+</div>
+
+<div class="gallery-card">
+<img src="images/وقت الاسترخاء.jpg" onclick="openImage(this)">
+<p>كلب يسترخي بعد يوم مليء بالأنشطة.</p>
+</div>
+
+<div class="gallery-card">
+<img src="images/وقت المشي باشراف المدربين.jpg" onclick="openImage(this)">
+<p>وقت المشي اليومي تحت إشراف المدربين.</p>
+</div>
+
+</div>
+
+<div class="buttons-services">
+<button onclick="zoomIn()">🔍 تكبير</button>
+<button onclick="zoomOut()">🔎 تصغير</button>
+</div>
+
+</main>
+
+<footer>
+<p>© 2026 Loving Homes Dog Hotel</p>
+</footer>
+<div id="imagePopup" class="image-popup" onclick="closeImage()">
+<img id="popupImg">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
